@@ -1,0 +1,3 @@
+-- AlterTable
+ALTER TABLE "User" ADD COLUMN     "freeStoriesLeft" INTEGER NOT NULL DEFAULT 3,
+ADD COLUMN     "isPremium" BOOLEAN NOT NULL DEFAULT false;
